@@ -97,6 +97,11 @@
     dropdown.style.top  = (rect.bottom + 8) + 'px';
     dropdown.style.left = rect.left + 'px';
     dropdown.style.width = rect.width + 'px';
+    // Never taller than the space actually visible below the input (keeps the
+    // list from covering the whole screen when the mobile keyboard is open)
+    const vh = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+    const room = vh - (rect.bottom + 8) - 12;
+    dropdown.style.maxHeight = Math.max(140, Math.min(420, room)) + 'px';
   }
 
   /* ── Init a single search input ─────────────────────────────── */
@@ -201,6 +206,9 @@
     // Reposition on scroll/resize so it tracks the input
     window.addEventListener('scroll', () => { if (dropdown.classList.contains('open')) positionDropdown(dropdown, inputEl); }, true);
     window.addEventListener('resize', () => { if (dropdown.classList.contains('open')) positionDropdown(dropdown, inputEl); });
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', () => { if (dropdown.classList.contains('open')) positionDropdown(dropdown, inputEl); });
+    }
 
     inputEl.addEventListener('focus', () => {
       if (inputEl.value.trim().length >= 2) {

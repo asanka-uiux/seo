@@ -183,6 +183,7 @@
   .co-help, .co-help-text { display: none; }
   .co-main-inner { padding: 10px 16px; gap: 16px; flex-wrap: wrap; }
   .co-search { order: 3; max-width: none; flex-basis: 100%; }
+  .co-search input { font-size: 16px; } /* 16px stops iOS Safari zooming the page on focus */
   .co-nav-inner { padding: 0 16px; }
   .co-livechat { display: none; }
 }
