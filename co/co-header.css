@@ -1,0 +1,205 @@
+/* ══════════════════════════════════════════════════════════════
+   CUSTOM OFFSETS — GLOBAL HEADER   (Figma node 62:1890)
+   Three rows: announcement bar · main header · nav bar.
+   Shared by all pages; loaded after styles.css so it fully owns the
+   new .co-* header markup. Saira (display/labels) + Inter (live chat).
+   ══════════════════════════════════════════════════════════════ */
+
+.co-header {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  font-family: 'Saira', 'Segoe UI', sans-serif;
+}
+.co-header *, .co-header *::before, .co-header *::after { box-sizing: border-box; }
+.co-header a { text-decoration: none; color: inherit; }
+
+/* ── Row 1 — Announcement bar ──────────────────────────────── */
+.co-announce {
+  background: #111;
+  border-bottom: 2px solid #790000;
+  box-shadow: 0 2px 6px rgba(155,27,27,.35);
+  padding: 4px 0 6px;
+}
+.co-announce-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.co-announce-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: #fff;
+  white-space: nowrap;
+}
+.co-announce-item strong { font-weight: 700; color: #b50202; }
+.co-announce-item svg { width: 20px; height: 20px; flex-shrink: 0; }
+.co-announce-dot {
+  font-size: 14px; line-height: 20px; font-weight: 600;
+  color: rgba(255,255,255,.25);
+}
+
+/* ── Row 2 — Main header ───────────────────────────────────── */
+.co-main { background: #fff; border-bottom: 1px solid #e0e0e0; }
+.co-main-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 10px 48px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.co-logo { flex-shrink: 0; display: block; }
+.co-logo img { height: 44px; width: auto; display: block; }
+
+/* Search */
+.co-search { position: relative; flex: 1 1 auto; max-width: 560px; display: flex; }
+.co-search input {
+  width: 100%;
+  height: 42px;
+  background: #f7f7f7;
+  border: 1px solid #d0d0d0;
+  padding: 0 56px 0 17px;
+  font-family: 'Saira', sans-serif;
+  font-size: 14px;
+  color: #111;
+  border-radius: 4px;
+  outline: none;
+}
+.co-search input::placeholder { color: #757575; }
+.co-search-btn {
+  position: absolute;
+  top: 0; right: 0;
+  height: 100%;
+  width: 46px;
+  background: #790000;
+  border: 1px solid #790000;
+  border-radius: 0 4px 4px 0;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  color: #fff;
+  transition: background .2s;
+}
+.co-search-btn:hover { background: #9b1b1b; }
+.co-search-btn svg { width: 18px; height: 18px; }
+
+/* Actions */
+.co-actions { flex-shrink: 0; margin-left: auto; display: flex; align-items: center; gap: 24px; }
+.co-help { display: inline-flex; align-items: center; gap: 10px; }
+.co-help > svg { width: 24px; height: 24px; flex-shrink: 0; color: #b50202; }
+.co-help-text { display: flex; flex-direction: column; }
+.co-help-lbl { font-size: 14px; font-weight: 600; color: #6b6b6b; line-height: 20px; }
+.co-help-num { font-size: 22px; font-weight: 600; color: #111; line-height: 28px; }
+.co-account { display: inline-flex; }
+.co-account svg { width: 30px; height: 30px; color: #1e1e1e; }
+
+.co-cart { position: relative; display: inline-flex; }
+.co-cart-icon { width: 30px; height: 30px; display: block; }
+.co-cart-badge {
+  position: absolute;
+  top: -10px; right: -12px;
+  width: 26px; height: 26px;
+  display: flex; align-items: center; justify-content: center;
+}
+.co-cart-badge svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-8deg); }
+.co-cart-qty {
+  position: relative;
+  font-size: 12px; font-weight: 600; line-height: 12px;
+  color: #fff;
+  text-shadow: 0 0 3px rgba(0,0,0,.3);
+}
+
+/* ── Row 3 — Nav bar ───────────────────────────────────────── */
+.co-nav { background: #1e1e1e; }
+.co-nav-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 48px;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+}
+.co-nav-links { display: flex; align-items: stretch; color: #ffffffcc; }
+.co-nav-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px 14px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.8);
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: background .2s, color .2s;
+}
+.co-nav-link:hover { color: #fff; background: rgba(255,255,255,.05); }
+.co-nav-link.is-active {
+  background: rgba(181,2,2,.2);
+  border-bottom-color: #b50202;
+  color: #fff;
+  font-weight: 600;
+}
+.co-nav-link--deals { background: rgba(181,2,2,.4); color: #fff; }
+.co-nav-link--deals:hover { background: rgba(181,2,2,.55); color: #fff; }
+
+.co-livechat {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: center;
+  padding: 9px 17px;
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.8);
+  white-space: nowrap;
+  transition: background .2s, color .2s;
+}
+.co-livechat:hover { background: rgba(255,255,255,.18); color: #fff; }
+.co-livechat svg { width: 20px; height: 20px; flex-shrink: 0; }
+
+/* ── Responsive ────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .co-main-inner { padding: 10px 24px; gap: 24px; }
+  .co-nav-inner  { padding: 0 24px; overflow-x: auto; scrollbar-width: none; }
+  .co-nav-inner::-webkit-scrollbar { display: none; }
+}
+@media (max-width: 860px) {
+  .co-announce-inner { gap: 8px; padding: 0 16px; }
+  .co-help, .co-help-text { display: none; }
+  .co-main-inner { padding: 10px 16px; gap: 16px; flex-wrap: wrap; }
+  .co-search { order: 3; max-width: none; flex-basis: 100%; }
+  .co-nav-inner { padding: 0 16px; }
+  .co-livechat { display: none; }
+}
+@media (max-width: 480px) {
+  .co-logo img { height: 34px; }
+  .co-announce-item, .co-announce-dot { font-size: 13px; }
+}
+
+
+/* Visible keyboard focus where the legacy rules set outline:none (WCAG 2.4.7) */
+.co-search input:focus-visible,
+.header-search input:focus-visible,
+.hero-search-wrap input:focus-visible {
+  outline: 2px solid #9B1B1B;
+  outline-offset: 2px;
+}
+.co-header a:focus-visible,
+.co-header button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}

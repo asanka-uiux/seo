@@ -1,0 +1,159 @@
+/* ══════════════════════════════════════════════════════════════
+   CUSTOM OFFSETS — BRAND SKIN OVERRIDE  (all pages)
+   Boss Red palette + Saira / Inter typography + 4px corners
+   ──────────────────────────────────────────────────────────────
+   Source of truth:
+     • co-redesign-handoff-apr23/design-tokens.json  (CO colors)
+     • co-redesign-handoff-apr23/font-instructions.md (Saira + Inter)
+     • newest redesigned pages (-faq, -what-is-offset)
+   Layered AFTER styles.css / wheels.css. Swaps colours + fonts +
+   corner radii only; page layout and geometry are left intact.
+   Sections 1-8 cover index.html; section 9 covers the guide pages
+   (wheels / tires / suspension) styled by wheels.css.
+   ══════════════════════════════════════════════════════════════ */
+
+/* 1 ─ TOKENS ─────────────────────────────────────────────────── */
+:root {
+  /* Re-point the legacy teal/navy tokens to the CO brand palette */
+  --clr-primary:    #1E1E1E;   /* charcoal — was navy #101828 (dark text/elements) */
+  --clr-teal:       #9B1B1B;   /* Boss Red — was teal accent #00bda5 */
+  --clr-teal-lt:    #9B1B1B;   /* Boss Red — was bright teal #41f2d0 (search btn) */
+  --clr-dark-nav:   #1E1E1E;   /* nav bar charcoal — was #2a2a2a */
+  --clr-newsletter: #1E1E1E;   /* newsletter charcoal — was navy #101828 */
+  --clr-gray-50:    #F7F7F7;   /* brand off-white sections */
+
+  /* Brand extras */
+  --boss-red:       #9B1B1B;
+  --boss-red-hot:   #C42B2B;
+  --boss-red-deep:  #6E1212;
+  --co-charcoal:    #1E1E1E;
+  --co-border:      #3A3A3A;
+
+  --font-display:   'Saira', 'Oswald', 'Segoe UI', sans-serif;
+  --font-body:      'Inter', sans-serif;
+}
+
+/* 2 ─ TYPOGRAPHY ─────────────────────────────────────────────── */
+body, input, button { font-family: var(--font-body); }
+
+/* Display / headings / labels / nav / buttons → Saira (condensed-industrial) */
+.logo,
+.hero-title, .section-title, .cat-label,
+.featured-title, .vid-title, .blog-ttl, .blog-cta-title, .nl-title,
+.featured-channel, .blog-cat, .trending-lbl,
+.nav-link, .nav-resources, .header-cart-lbl, .header-phone .lbl,
+.header-account-info .name, .footer-col-title, .latest-badge,
+.search-btn, .blog-cta-btn, .nl-btn, .yt-btn {
+  font-family: var(--font-display);
+}
+
+/* Section + display headings — uppercase, per the CO heading spec */
+.hero-title    { text-transform: uppercase; letter-spacing: 0; }
+.section-title { text-transform: uppercase; letter-spacing: .5px; font-weight: 700; }
+
+/* Buttons — uppercase Saira (cta/button token) */
+.search-btn, .blog-cta-btn, .nl-btn, .yt-btn {
+  text-transform: uppercase; letter-spacing: .5px;
+}
+
+/* Descriptions / body paragraphs → Inter */
+.hero-desc, .blog-exc, .blog-cta-sub, .nl-sub {
+  font-family: var(--font-body);
+}
+
+/* Footer: Open Sans is forbidden in the CO type system → Inter */
+.footer-col p,
+.footer-col .col-link-list a,
+.contact-block .ch, .contact-block a, .contact-block .csub {
+  font-family: var(--font-body);
+}
+
+/* 3 ─ HEADER ─────────────────────────────────────────────────── */
+.site-header { border-top: 2px solid var(--boss-red); }   /* CO header rule */
+.logo em     { color: var(--boss-red); }
+/* magnifier asset reads dark — force white so it shows on the red button */
+.header-search-btn img { filter: brightness(0) invert(1); }
+.nav-resources { border-left-color: var(--co-border); }
+
+/* 4 ─ ACCENTS that hard-coded the teal rgba ──────────────────── */
+.latest-badge { box-shadow: 0 4px 12px rgba(155,27,27,.4); }
+.search-result-title mark,
+.search-badge,
+.search-result-item:hover  .search-result-arrow,
+.search-result-item.active .search-result-arrow { color: var(--boss-red); }
+.search-badge { background: rgba(155,27,27,.1); }
+
+/* 5 ─ PRIMARY CTAs → Boss Red ────────────────────────────────── */
+.blog-cta-btn        { background: var(--boss-red); }
+.blog-cta-btn:hover  { background: var(--boss-red-hot); }
+.hero-search-wrap .search-btn:hover { opacity: 1; background: var(--boss-red-hot); }
+.nl-btn { color: var(--boss-red); }          /* white pill, Boss Red label */
+
+/* 6 ─ NEWSLETTER (charcoal card) ─────────────────────────────── */
+.nl-input { border-color: var(--co-border); }
+
+/* 7 ─ BLOG — interaction ─────────────────────────────────────── */
+/* allow cards to lift/cast shadow (styles.css clips the grid) + fade on paging */
+.blog-grid { overflow: visible; transition: opacity .22s ease; }
+.blog-grid.is-fading { opacity: 0; }
+
+.blog-card { cursor: pointer; transition: transform .25s ease; }
+.blog-card:hover { transform: translateY(-6px); }
+.blog-img-wrap { transition: box-shadow .25s ease; }
+.blog-card:hover .blog-img-wrap { box-shadow: 0 14px 28px rgba(0,0,0,.16); }
+.blog-img-wrap img { transition: transform .4s ease; }
+.blog-card:hover .blog-img-wrap img { transform: scale(1.06); }
+
+.blog-ttl, .read-more, .read-more svg { transition: color .2s ease, transform .2s ease; }
+.blog-card:hover .blog-ttl   { color: var(--boss-red); }
+.blog-card:hover .read-more  { color: var(--boss-red); }
+.blog-card:hover .read-more svg { transform: translateX(3px); }
+
+/* prev/next buttons — Boss Red on hover, dimmed when disabled */
+.blog-btn { transition: background .2s, border-color .2s, opacity .2s; }
+.blog-btn:hover:not(:disabled) { background: var(--boss-red); border-color: var(--boss-red); }
+.blog-btn:hover:not(:disabled) svg path { stroke: #fff; }
+.blog-btn:disabled { opacity: .35; cursor: not-allowed; }
+
+/* 8 ─ CORNERS — uniform 4px radius (brand "md" token) ────────── */
+/* Squares off the page: pills, rounded cards, thumbs, buttons → 4px.
+   Circular play-buttons + the pulse dot stay round (not "corners"). */
+.hero-search-wrap input,
+.hero-search-wrap .search-btn,
+.trending-tag,
+.cat-img-wrap, .cat-img-wrap img,
+.featured-thumb,
+.latest-badge,
+.video-item,
+.vid-thumb,
+.yt-btn,
+.blog-btn,
+.blog-img-wrap,
+.blog-cta-btn,
+.newsletter-card,
+.nl-input, .nl-btn,
+.search-dropdown,
+.search-result-icon {
+  border-radius: 4px;
+}
+
+/* 9 ─ GUIDE PAGES — wheels / tires / suspension (wheels.css) ──── */
+/* teal accent (#00bda5) → Boss Red */
+.sidebar-item.active {
+  background: var(--boss-red);
+  border-color: var(--boss-red);
+  box-shadow: 0 8px 16px rgba(155,27,27,.25), 0 4px 6px rgba(155,27,27,.15);
+}
+.section-list li::before,
+.section-cta-hint,
+.faq-q:hover { color: var(--boss-red); }
+
+/* headings & labels → Saira (body copy stays Inter) */
+.back-link, .sidebar-label, .sidebar-item-title, .sidebar-help-label,
+.section-heading, .section-sub-heading, .section-cta-hint,
+.faq-section-label, .faq-q { font-family: var(--font-display); }
+
+/* corners → 4px (matches the rest of the site) */
+.sidebar-item, .sidebar-icon, .sidebar-help, .sidebar-chat-btn,
+.section-hero-img { border-radius: 4px; }
+.mobile-panel { border-radius: 0 0 4px 4px; }

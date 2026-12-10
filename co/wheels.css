@@ -1,0 +1,747 @@
+/* ================================================================
+   WHEELS PAGE — wheels.css
+   Page-specific styles for the Wheel Guide
+   ================================================================ */
+
+/* ── Back bar ───────────────────────────────────────────────── */
+.back-bar {
+  background: #fff;
+  border-bottom: 1px solid #f3f4f6;
+  padding: 0 120px;
+}
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 60px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #6a7282;
+  text-decoration: none;
+  letter-spacing: 1.05px;
+  text-transform: uppercase;
+  transition: color .2s;
+}
+.back-link:hover { color: #101828; }
+.back-link svg { flex-shrink: 0; }
+
+/* ── Guide layout (sidebar + main) ─────────────────────────── */
+.guide-layout {
+  display: flex;
+  align-items: flex-start;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 64px 80px 120px;
+  gap: 64px;
+}
+
+/* ── STICKY SIDEBAR ─────────────────────────────────────────── */
+.guide-sidebar {
+  flex-shrink: 0;
+  width: 320px;
+  position: sticky;
+  top: 148px; /* sticky header (81px top + 56px nav + small gap) */
+  align-self: flex-start;  /* must have this for sticky to work in flex */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* no overflow, no max-height — sidebar never scrolls */
+}
+
+/* Sidebar label */
+.sidebar-label {
+  font-size: 11px;
+  font-weight: 900;
+  color: #6a7282;
+  letter-spacing: 2.26px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* Sidebar nav */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Individual nav item */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0 14px;
+  height: 60px;
+  background: #fff;
+  border: 1px solid #f3f4f6;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: background .2s, border-color .2s, box-shadow .2s;
+  position: relative;
+}
+.sidebar-item:hover:not(.active) {
+  background: #f9fafb;
+  border-color: #e5e7eb;
+}
+
+/* Active state */
+.sidebar-item.active {
+  background: #00bda5;
+  border-color: #00bda5;
+  box-shadow: 0 8px 16px 0 rgba(0,189,165,.25), 0 4px 6px 0 rgba(0,189,165,.15);
+}
+.sidebar-item.active .sidebar-item-title { color: #fff; }
+.sidebar-item.active .sidebar-item-sub { color: rgba(255,255,255,.9); }
+
+/* Sidebar icon container */
+.sidebar-icon {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  background: #f9fafb;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sidebar-icon img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+.teal-icon {
+  background: #f9fafb;
+}
+/* All icon backgrounds go semi-transparent on the active (teal) item */
+.sidebar-item.active .sidebar-icon {
+  background: rgba(249,250,251,.2);
+}
+/* All icons turn white when active */
+.sidebar-item.active .sidebar-icon img {
+  filter: brightness(0) invert(1);
+}
+.info-icon {
+  font-size: 17px;
+  color: #101828;
+  line-height: 1;
+}
+.sidebar-item.active .info-icon {
+  color: #fff;
+}
+
+/* Sidebar item text */
+.sidebar-item-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.sidebar-item-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #101828;
+  letter-spacing: -.31px;
+  white-space: nowrap;
+  line-height: 1.25;
+}
+.sidebar-item-sub {
+  font-size: 11px;
+  font-weight: 700;
+  color: #6a7282;
+  letter-spacing: 1.07px;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+/* Active green dot */
+.active-dot {
+  width: 6px;
+  height: 6px;
+  background: #00ff44;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Need Help box */
+.sidebar-help {
+  background: #f9fafb;
+  border: 1px solid #f3f4f6;
+  border-radius: 16px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.sidebar-help-label {
+  font-size: 11px;
+  font-weight: 900;
+  color: #6a7282;
+  letter-spacing: 1.22px;
+  text-transform: uppercase;
+  margin: 0;
+}
+.sidebar-help-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: #4a5565;
+  line-height: 1.625;
+  letter-spacing: -.15px;
+  margin: 0;
+}
+.sidebar-chat-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 46px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px 0 rgba(0,0,0,.1), 0 1px 2px 0 rgba(0,0,0,.1);
+  font-size: 14px;
+  font-weight: 700;
+  color: #101828;
+  letter-spacing: -.15px;
+  cursor: pointer;
+  transition: background .2s, box-shadow .2s;
+}
+.sidebar-chat-btn:hover {
+  background: #f9fafb;
+  box-shadow: 0 4px 6px 0 rgba(0,0,0,.08);
+}
+
+/* ── MAIN CONTENT ───────────────────────────────────────────── */
+.guide-main {
+  flex: 1;
+  min-width: 0;
+  max-width: 900px;
+}
+
+/* Section visibility */
+.guide-section {
+  display: none;
+  flex-direction: column;
+  gap: 40px;
+  animation: fadeIn .25s ease;
+}
+.guide-section.active {
+  display: flex;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero image */
+.section-hero-img {
+  width: 100%;
+  height: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.section-hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Headings */
+.section-heading {
+  font-size: 24px;
+  font-weight: 700;
+  color: #101828;
+  letter-spacing: .57px;
+  text-transform: uppercase;
+  line-height: 1.375;
+  margin: 0;
+}
+.section-sub-heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: #101828;
+  letter-spacing: .2px;
+  margin: 24px 0 8px;
+}
+
+/* Body text */
+.section-body {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.section-body p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #4a5565;
+  line-height: 1.625;
+  letter-spacing: -.44px;
+  margin: 0;
+}
+
+/* Lists */
+.section-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.section-list li {
+  font-size: 18px;
+  font-weight: 500;
+  color: #4a5565;
+  line-height: 1.625;
+  letter-spacing: -.44px;
+  padding-left: 20px;
+  position: relative;
+}
+.section-list li::before {
+  content: '•';
+  color: #00bda5;
+  font-weight: 700;
+  position: absolute;
+  left: 0;
+}
+
+/* CTA hint text */
+.section-cta-hint {
+  font-size: 24px;
+  font-weight: 700;
+  color: #00bda5;
+  letter-spacing: .57px;
+  text-transform: capitalize;
+  text-align: left;
+  padding: 36px 10px 10px;
+  margin: 0;
+}
+
+/* ── FAQ ACCORDION ──────────────────────────────────────────── */
+
+/* FAQ label (⊙ FAQ) */
+.faq-section-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #374151;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+}
+.faq-section-label svg,
+.faq-section-label img {
+  flex-shrink: 0;
+  filter: brightness(0) saturate(100%) invert(24%) sepia(8%) saturate(800%) hue-rotate(175deg) brightness(95%);
+  width: 48px;
+  height: 48px;
+}
+
+/* Section intro text */
+.section-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.section-intro p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #4a5565;
+  line-height: 1.625;
+  letter-spacing: -.44px;
+  margin: 0;
+}
+
+/* FAQ list container */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #f3f4f6;
+}
+
+/* Individual FAQ item */
+.faq-item {
+  border-bottom: 1px solid #f3f4f6;
+}
+
+/* Question button */
+.faq-q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 24px 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 18px;
+  font-weight: 700;
+  color: #101828;
+  line-height: 1.4;
+  letter-spacing: -.2px;
+  transition: color .15s;
+}
+.faq-q:hover { color: #00bda5; }
+
+/* Chevron icon */
+.faq-chevron {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  transform: rotate(180deg); /* closed: point down (expand) */
+  transition: transform .25s ease;
+}
+.faq-q[aria-expanded="true"] .faq-chevron {
+  transform: rotate(0deg); /* open: point up (collapse) */
+}
+.faq-q[aria-expanded="true"] {
+  color: #101828;
+}
+
+/* Answer panel — grid collapse trick */
+.faq-a {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows .3s ease;
+}
+.faq-a.open {
+  grid-template-rows: 1fr;
+}
+/* Outer wrap: overflow:hidden on this element is what makes the collapse work.
+   NO padding here — padding would leak through the collapsed row. */
+.faq-a-wrap {
+  overflow: hidden;
+}
+/* Inner wrap: padding lives here so it collapses with the content */
+.faq-a-inner {
+  padding-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.faq-a-inner {
+  padding-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-a-inner p,
+.faq-a-inner ul {
+  font-size: 16px;
+  font-weight: 400;
+  color: #4a5565;
+  line-height: 1.75;
+  letter-spacing: -.15px;
+  margin: 0;
+}
+.faq-a-inner ul {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: disc;
+}
+.faq-a-inner li {
+  font-size: 16px;
+  color: #4a5565;
+  line-height: 1.75;
+}
+
+
+/* ── RELATED MEDIA (videos + articles at the end of a section) ─── */
+.guide-related {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+.rm-block {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.rm-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.rm-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #101828;
+  letter-spacing: .2px;
+  margin: 0;
+}
+.rm-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #101828;
+  text-decoration: none;
+  transition: opacity .2s;
+}
+.rm-more:hover { opacity: .65; }
+.rm-more svg { flex-shrink: 0; }
+
+/* Video row — 4-up on desktop, no featured. auto-fill keeps it responsive. */
+.rm-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+.rm-video {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+.rm-video-thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #e5e7eb;
+}
+.rm-video-thumb img.thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .3s ease;
+}
+.rm-video:hover .rm-video-thumb img.thumb { transform: scale(1.04); }
+.rm-play {
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 44px; height: 44px;
+  padding-left: 3px;
+  background: rgba(255,255,255,.9);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 6px 14px rgba(0,0,0,.18);
+  transition: transform .2s, background .2s;
+}
+.rm-video:hover .rm-play {
+  background: #fff;
+  transform: translate(-50%, -50%) scale(1.08);
+}
+.rm-video-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #101828;
+  line-height: 1.35;
+  letter-spacing: -.2px;
+}
+
+/* Articles block reuses the front-page .blog-* styles. Keep the grid
+   responsive to the narrower guide-main width. */
+.rm-articles .blog-grid {
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+.rm-head .blog-btn { color: #101828; }
+.rm-head .blog-btn:disabled { opacity: .4; cursor: default; }
+.rm-head .blog-btn:disabled:hover { background: #fff; }
+
+/* ── RESPONSIVE ─────────────────────────────────────────────── */
+
+/* Tablet (1100px) */
+@media (max-width: 1100px) {
+  .guide-layout {
+    padding: 40px 32px;
+    gap: 40px;
+  }
+  .guide-sidebar { width: 280px; }
+}
+
+/* ── Section header row (label + heading) ───────────────────── */
+.section-header-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+/* Desktop: show [icon] FAQ above the title */
+.section-header-row .faq-section-label { order: -1; }
+.section-header-row .section-heading    { order:  0; }
+
+/* ── Mobile chevron (hidden on desktop) ─────────────────────── */
+.mobile-chevron {
+  display: none;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  color: #6a7282;
+  transition: transform .25s ease, color .2s;
+  margin-left: auto;
+}
+.mobile-chevron svg { display: block; }
+
+/* ── Mobile panel (hidden on desktop) ───────────────────────── */
+.mobile-panel {
+  display: none;
+}
+
+/* ════════════════════════════════════════════════════════════════
+   LARGE MOBILE — 820px
+   Sidebar stacks on top; guide-main hidden; accordion takes over
+   ════════════════════════════════════════════════════════════════ */
+@media (max-width: 820px) {
+  .back-bar { padding: 0 20px; }
+
+  .guide-layout {
+    flex-direction: column;
+    padding: 16px 16px 48px;
+    gap: 0;
+  }
+  .guide-sidebar {
+    width: 100%;
+    position: static;
+    max-height: none;
+    gap: 12px;
+  }
+
+  /* Hide the desktop main content panel */
+  .guide-main { display: none !important; }
+
+  /* Show mobile chevron on each nav item */
+  .mobile-chevron { display: flex; }
+  .sidebar-item.active .mobile-chevron {
+    transform: rotate(180deg);
+    color: #fff;
+  }
+
+  /* Remove margin-left: auto from active-dot so chevron sits at the right */
+  .sidebar-item { position: relative; }
+
+  /* Mobile panel — grid collapse animation */
+  .mobile-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    overflow: hidden;
+    transition: grid-template-rows .35s ease;
+    background: #fff;
+    border-radius: 0 0 12px 12px;
+    margin-bottom: 4px;
+  }
+  .mobile-panel.open {
+    grid-template-rows: 1fr;
+  }
+
+  /* guide-section inside a mobile panel must always flex (not display:none) */
+  .mobile-panel > .guide-section {
+    overflow: hidden;
+    display: flex !important;
+    padding: 20px 4px 16px;
+    min-height: 0;
+  }
+
+  /* Reset desktop order — mobile keeps DOM order (heading first) */
+  .section-header-row .faq-section-label { order: 0; }
+  .section-header-row .section-heading    { order: 0; }
+
+  /* Section heading + FAQ label on one line */
+  .section-header-row {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .section-header-row .section-heading {
+    flex: 1;
+    font-size: 18px;
+    text-transform: uppercase;
+  }
+  .section-header-row .faq-section-label {
+    font-size: 15px;
+    gap: 8px;
+    letter-spacing: 1.5px;
+  }
+  .section-header-row .faq-section-label img,
+  .section-header-row .faq-section-label svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* Content tweaks for mobile */
+  .faq-section-label { font-size: 18px; gap: 12px; }
+  .faq-section-label img,
+  .faq-section-label svg { width: 36px; height: 36px; }
+  .section-cta-hint { font-size: 18px; padding: 24px 0 8px; }
+  .section-hero-img { height: 240px; }
+  .section-heading { font-size: 20px; }
+  .section-body p,
+  .section-list li { font-size: 16px; }
+
+  /* Related media */
+  .guide-related { gap: 36px; }
+  .rm-title { font-size: 18px; }
+  .rm-videos { gap: 14px; }
+  .rm-video-title { font-size: 14px; }
+}
+
+/* ════════════════════════════════════════════════════════════════
+   SMALL MOBILE — 480px
+   ════════════════════════════════════════════════════════════════ */
+@media (max-width: 480px) {
+  .back-bar { padding: 0 16px; }
+  .guide-layout { padding: 12px 12px 40px; }
+
+  .sidebar-item-title { font-size: 14px; }
+  .section-hero-img { height: 190px; }
+
+  .faq-section-label { font-size: 15px; gap: 10px; }
+  .faq-section-label img,
+  .faq-section-label svg { width: 28px; height: 28px; }
+  .faq-q { font-size: 15px; padding: 18px 0; }
+  .faq-a-inner p,
+  .faq-a-inner li { font-size: 14px; }
+  .section-cta-hint { font-size: 16px; }
+  .sidebar-help { padding: 16px; }
+}
+
+
+/* ── Accessibility (WCAG 2.2 AA) ───────────────────────────── */
+html { scroll-padding-top: 160px; } /* keep focused items clear of the sticky header (2.4.11) */
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: absolute; left: 8px; top: -60px; z-index: 1000;
+  background: #101828; color: #fff; padding: 12px 20px;
+  font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 4px;
+}
+.skip-link:focus { top: 8px; outline: 2px solid #fff; outline-offset: 2px; }
+
+.sidebar-item:focus-visible,
+.sidebar-chat-btn:focus-visible,
+.faq-q:focus-visible,
+.back-link:focus-visible {
+  outline: 2px solid #101828;
+  outline-offset: 2px;
+}
+.sidebar-item.active:focus-visible { outline-color: #101828; box-shadow: 0 0 0 2px #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
