@@ -480,9 +480,9 @@ button { cursor: pointer; border: none; background: none; }
   display: inline-flex; align-items: center; gap: 4px;
   font-size: 16px; font-weight: 700; color: var(--clr-primary);
   letter-spacing: -.31px; margin-top: 8px;
-  transition: opacity .2s;
+  transition: color .2s;
 }
-.read-more:hover { opacity: .7; }
+.read-more:hover { color: var(--clr-teal); }
 .read-more img { width: 20px; height: 20px; }
 
 /* ─────────────────────────────────────────────────────────── */
@@ -599,7 +599,7 @@ button { cursor: pointer; border: none; background: none; }
   font-size: 12px; color: #000; text-decoration: underline;
   line-height: 24px; display: block;
 }
-.footer-col .col-link-list a:hover { color: var(--clr-gray-600); }
+.footer-col .col-link-list a:hover { color: var(--clr-teal); }
 
 .contact-block { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
 .contact-block .ch { font-family: 'Barlow', sans-serif; font-size: 16px; font-weight: 700; color: #000; margin-bottom: 2px; }
@@ -621,7 +621,7 @@ button { cursor: pointer; border: none; background: none; }
 }
 .footer-terms p { font-size: 14px; color: #000; line-height: 30px; }
 .footer-terms a { text-decoration: underline; color: #000; }
-.footer-terms a:hover { color: var(--clr-gray-600); }
+.footer-terms a:hover { color: var(--clr-teal); }
 
 /* ══════════════════════════════════════════════════════════════
    SEARCH DROPDOWN

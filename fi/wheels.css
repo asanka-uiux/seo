@@ -22,7 +22,7 @@
   text-transform: uppercase;
   transition: color .2s;
 }
-.back-link:hover { color: #101828; }
+.back-link:hover { color: #7914D1; } /* site purple */
 .back-link svg { flex-shrink: 0; }
 
 /* ── Guide layout (sidebar + main) ─────────────────────────── */
@@ -391,7 +391,7 @@
   letter-spacing: -.2px;
   transition: color .15s;
 }
-.faq-q:hover { color: #00806f; } /* was #00bda5 (2.38:1) */
+.faq-q:hover { color: #7914D1; } /* site purple, 7.41:1 */
 
 /* Chevron icon */
 .faq-chevron {
