@@ -52,7 +52,7 @@
 .sidebar-label {
   font-size: 11px;
   font-weight: 900;
-  color: #99a1af;
+  color: #6a7282; /* was #99a1af (2.60:1) */
   letter-spacing: 2.26px;
   text-transform: uppercase;
   margin: 0;
@@ -148,9 +148,9 @@
   line-height: 1.25;
 }
 .sidebar-item-sub {
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 700;
-  color: #99a1af;
+  color: #6a7282; /* was #99a1af (2.60:1) */
   letter-spacing: 1.07px;
   text-transform: uppercase;
   line-height: 1.5;
@@ -176,9 +176,9 @@
   gap: 12px;
 }
 .sidebar-help-label {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 900;
-  color: #99a1af;
+  color: #6a7282; /* was #99a1af (2.60:1) */
   letter-spacing: 1.22px;
   text-transform: uppercase;
   margin: 0;
@@ -391,7 +391,7 @@
   letter-spacing: -.2px;
   transition: color .15s;
 }
-.faq-q:hover { color: #00bda5; }
+.faq-q:hover { color: #00806f; } /* was #00bda5 (2.38:1) */
 
 /* Chevron icon */
 .faq-chevron {
@@ -485,7 +485,7 @@
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  color: #99a1af;
+  color: #6a7282; /* was #99a1af (2.60:1) */
   transition: transform .25s ease, color .2s;
   margin-left: auto;
 }
@@ -607,3 +607,10 @@
   .section-cta-hint { font-size: 16px; }
   .sidebar-help { padding: 16px; }
 }
+
+/* ── Accessibility (WCAG 2.2 AA) ───────────────────────────── */
+.sidebar-item:focus-visible,
+.sidebar-chat-btn:focus-visible,
+.faq-q:focus-visible,
+.back-link:focus-visible { outline: 2px solid #131B25; outline-offset: 2px; }
+.sidebar-item.active:focus-visible { box-shadow: 0 0 0 2px #fff; }

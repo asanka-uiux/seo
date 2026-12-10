@@ -34,13 +34,15 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── Mobile detection ────────────────────────────────────── */
   const mq       = window.matchMedia('(max-width: 820px)');
   const isMobile = () => mq.matches;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const scrollBehavior = () => (reduceMotion.matches ? 'auto' : 'smooth');
 
   /* ── Inject mobile chevron + empty panel after each nav item ── */
   navItems.forEach(item => {
     // Chevron arrow (only visible on mobile via CSS)
     const chevron = document.createElement('span');
     chevron.className = 'mobile-chevron';
-    chevron.innerHTML = `<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+    chevron.innerHTML = `<svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none">
       <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>`;
     item.appendChild(chevron);
@@ -77,8 +79,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Scroll so the tapped item sits just below the sticky header
     setTimeout(() => {
-      item.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      item.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
     }, 50);
+  }
+
+  /* ── ARIA state: expose which item is active (desktop) / expanded (mobile) ── */
+  function syncAria() {
+    navItems.forEach(item => {
+      const on = item.classList.contains('active');
+      if (isMobile()) {
+        item.setAttribute('aria-expanded', on ? 'true' : 'false');
+        item.removeAttribute('aria-current');
+      } else {
+        item.removeAttribute('aria-expanded');
+        if (on) item.setAttribute('aria-current', 'true'); else item.removeAttribute('aria-current');
+      }
+    });
   }
 
   /* ── Mode initialisation ─────────────────────────────────── */
@@ -92,6 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
       activeItem.classList.remove('active'); // closeAllMobilePanels already removed it, but be safe
       openMobilePanel(activeItem);
     }
+    syncAria();
   }
 
   function initDesktop() {
@@ -105,21 +122,29 @@ document.addEventListener('DOMContentLoaded', () => {
         s.classList.toggle('active', s.id === firstItem.dataset.target);
       });
     }
+    syncAria();
   }
 
   // Run on load
   if (isMobile()) {
     initMobile();
+  } else {
+    syncAria();
   }
 
   // Re-run when viewport crosses the 820px breakpoint
-  mq.addEventListener('change', e => {
+  const onBreakpointChange = e => {
     if (e.matches) {
       initMobile();
     } else {
       initDesktop();
     }
-  });
+  };
+  if (mq.addEventListener) {
+    mq.addEventListener('change', onBreakpointChange);
+  } else if (mq.addListener) {
+    mq.addListener(onBreakpointChange); // Safari < 14
+  }
 
   /* ── Sidebar click handler ───────────────────────────────── */
   navItems.forEach(item => {
@@ -149,9 +174,10 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         if (guideMain) {
-          guideMain.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          guideMain.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
         }
       }
+      syncAria();
     });
   });
 
