@@ -178,6 +178,7 @@
   .co-nav-inner::-webkit-scrollbar { display: none; }
 }
 @media (max-width: 860px) {
+  .co-announce { display: none; } /* hide the Free Shipping / financing bar on mobile */
   .co-announce-inner { gap: 8px; padding: 0 16px; }
   .co-help, .co-help-text { display: none; }
   .co-main-inner { padding: 10px 16px; gap: 16px; flex-wrap: wrap; }
