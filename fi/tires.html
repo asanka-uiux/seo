@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Tires Guide: Types, Sizes, Ratings &amp; Performance | Fitment Industries</title>
+  <meta name="description" content="Pick the best tires for your car build. Compare all-season, summer, performance, and winter tires, plus learn how to read tire sizes and ratings." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="wheels.css" />
+</head>
+<body>
+<div class="page-wrap">
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- HEADER                                                       -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<header class="site-header">
+  <div class="header-top">
+    <a href="index.html" class="logo" style="font-family:'Barlow Condensed',sans-serif;font-size:22px;letter-spacing:1px;"><em>FITMENT</em>&nbsp;INDUSTRIES</a>
+    <div class="header-search">
+      <input type="text" id="header-search-input" placeholder="Search wheels, tires, suspension..." />
+      <button class="header-search-btn" aria-label="Search">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="#131B25" stroke-width="2"/><path d="M21 21l-4.35-4.35" stroke="#131B25" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="header-actions">
+      <div class="header-phone">
+        <span class="lbl">Need Help?</span>
+        <span class="num">920-419-3274</span>
+      </div>
+      <div class="header-account">
+        <div class="header-account-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="7" r="4" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="header-account-info">
+          <span class="name">My Account</span>
+          <span class="sub">Hello, Sign In</span>
+        </div>
+      </div>
+      <div class="header-cart">
+        <svg class="header-cart-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="3" y1="6" x2="21" y2="6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16 10a4 4 0 0 1-8 0" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="header-cart-lbl">Cart</span>
+        <span class="cart-badge">0</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- BACK BAR                                                     -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<div class="back-bar">
+  <a href="index.html" class="back-link">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+      <path d="M10 12L6 8L10 4" stroke="#6a7282" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    Back to Resources
+  </a>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- GUIDE LAYOUT                                                 -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<div class="guide-layout">
+
+  <!-- ── STICKY SIDEBAR ──────────────────────────────────────── -->
+  <aside class="guide-sidebar">
+    <p class="sidebar-label">Guide Navigation</p>
+    <nav class="sidebar-nav">
+
+      <button class="sidebar-item active" data-target="introduction">
+        <span class="sidebar-icon teal-icon"><span class="info-icon">ⓘ</span></span>
+        <span class="sidebar-item-text">
+          <span class="sidebar-item-title">Introduction</span>
+          <span class="sidebar-item-sub">Explore Section</span>
+        </span>
+        <span class="active-dot"></span>
+      </button>
+
+      <button class="sidebar-item" data-target="tire-types">
+        <span class="sidebar-icon"><img src="assets/icon_tire_type.svg" alt=""/></span>
+        <span class="sidebar-item-text">
+          <span class="sidebar-item-title">Types of Tires</span>
+          <span class="sidebar-item-sub">Explore Section</span>
+        </span>
+      </button>
+
+      <button class="sidebar-item" data-target="tire-ratings">
+        <span class="sidebar-icon"><img src="assets/icon_tire_rating.svg" alt="" /></span>
+        <span class="sidebar-item-text">
+          <span class="sidebar-item-title">Tire Ratings</span>
+          <span class="sidebar-item-sub">Explore Section</span>
+        </span>
+      </button>
+
+      <button class="sidebar-item" data-target="tire-size">
+        <span class="sidebar-icon"><img src="assets/icon_tire_size.svg" alt="" /></span>
+        <span class="sidebar-item-text">
+          <span class="sidebar-item-title">Tire Size</span>
+          <span class="sidebar-item-sub">Explore Section</span>
+        </span>
+      </button>
+
+      <button class="sidebar-item" data-target="tire-width">
+        <span class="sidebar-icon"><img src="assets/icon_wheel_width.svg" alt="" /></span>
+        <span class="sidebar-item-text">
+          <span class="sidebar-item-title">Tire Width</span>
+          <span class="sidebar-item-sub">Explore Section</span>
+        </span>
+      </button>
+
+      <button class="sidebar-item" data-target="tire-height">
+        <span class="sidebar-icon"><img src="assets/icon_tire_height.svg" alt="" /></span>
+        <span class="sidebar-item-text">
+          <span class="sidebar-item-title">Tire Height / Diameter</span>
+          <span class="sidebar-item-sub">Explore Section</span>
+        </span>
+      </button>
+
+    </nav>
+
+    <div class="sidebar-help">
+      <p class="sidebar-help-label">Need Help?</p>
+      <p class="sidebar-help-text">Chat with a fitment expert today for a guaranteed fit.</p>
+      <button class="sidebar-chat-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Launch Live Chat
+      </button>
+    </div>
+  </aside>
+
+  <!-- ── MAIN CONTENT ─────────────────────────────────────────── -->
+  <main class="guide-main">
+
+    <!-- INTRODUCTION -->
+    <section class="guide-section active" id="introduction">
+      <h1 class="section-heading">Car Tire Research and FAQs</h1>
+      <div class="section-body">
+        <p>If we were to ask you what the most important part of your car build is, what would you say? Of course every piece of your final build is essential, but we'd argue that tires can make or break a setup. Ranging from "nimble, athletic and fun" with the best tire choices to "outright hazard to drive" at the worst, tires are the only four contact points that your car has with the pavement. Once you set out to upgrade your car, you need to make sure you're getting the right tires for your situation and needs.</p>
+        <p>What type of tire should you get? How big should your tires be? We've put together plenty of research below on everything you need to know about aftermarket tire choices. Check it out below — hopefully this helps point you in the right direction for the best tires to wrap around your wheels!</p>
+      </div>
+      <p class="section-cta-hint">*Click On Any Category On The Left To Get Started</p>
+    </section>
+
+    <!-- TYPES OF TIRES -->
+    <section class="guide-section" id="tire-types">
+      <div class="faq-section-label"><img src="assets/icon_faq.svg" alt="" />FAQ</div>
+      <h1 class="section-heading">Types of Tires</h1>
+      <div class="section-intro">
+        <p>Before you can start your search for the perfect car tires, you need to know about the different types of tires and how they can impact your ride quality, handling, and overall comfort on the road. For cars, the most common tire types you'll see include options like All-Season, Summer, Performance, and Winter. Each type offers different advantages based on the time of year, weather conditions, pavement type, and more.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What are the best all-season tires for cars?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>The best all-season tires for cars are known for their versatility, offering a balance of performance, comfort, and durability across various weather conditions. Our favorite, though, would have to be the Kosic DRS-7, our Signature tire that offers class-leading performance and ride quality for a crazy affordable price point.</p><p>Top picks include the Michelin CrossClimate2, praised for its long tread life and comfort; the Continental ExtremeContact DWS06 Plus, known for excellent wet and dry traction; and the Goodyear Assurance WeatherReady, which provides good performance year-round. For the more budget-conscious among us, the Vercelli Strada II is consistently one of the best all-season tires in the market for the price year after year.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How do summer tires differ from all-season tires?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Summer tires are designed for optimal performance in warm conditions by offering enhanced grip, handling, and braking on dry and wet roads. They feature softer rubber compounds and tread patterns that maximize contact with the road, improving responsiveness.</p><p>In contrast, all-season tires are designed to provide moderate performance across a variety of conditions, including light winter weather — but like, light winter weather. You don't want to be trekking through a blizzard with a set of all-seasons on your car, so if we're getting ready for the powdery stuff, make sure you've got some winter tires on there.</p><p>All-season tires are probably what you'll want to use as a do-everything tire option, because they use a harder rubber compound and a tread pattern suitable for different climates. However, because of their tougher construction, all-season tires don't perform as well in extreme temperatures compared to summer tires.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What are the top-rated winter tires for cars?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Top-rated winter tires are designed to provide excellent traction and control when driving in snow or in icy conditions. Leading options include the Bridgestone Blizzak WS90, known for its exceptional grip in ice and snow; the Michelin X-Ice Xi3, offering excellent durability and performance in cold weather; and the Nokian Hakkapeliitta R5, which is highly regarded for its superior handling on icy roads.</p><p>These tires use specialized rubber compounds and tread designs to enhance safety and performance during winter driving. Some winter tires are studdable, meaning that you're able to add studs to them to increase traction as the tire rotates. For studdable options, we like the Cooper Evolution Winter and General AltiMAX Arctic. Studded tires are only necessary in the most extreme climates. For most cases, a good set of winter tires should get you all the performance benefits you need.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How to choose the right performance tires for a car?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>To choose the right performance tires, consider your driving style, typical road conditions, and vehicle specifications. Look for tires that offer high-speed stability, cornering grip, and enhanced braking performance. Popular choices include the Michelin Pilot Sport 4S for its excellent balance of dry and wet traction, and the Continental ExtremeContact Sport02 for its high-performance capabilities.</p><p>There are quite a few considerations to make in order to find a truly perfect tire. We'd recommend checking the tire's speed rating, treadwear rating, and consider if you need summer, all-season, or track-focused tires to match your driving needs.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Are there car tires designed for fuel efficiency?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Yes, car tires designed for fuel efficiency are known as low rolling resistance tires and they help reduce energy loss as the tire rolls, thereby improving fuel economy. Notable options include the Michelin Energy Saver A/S and the Bridgestone Ecopia EP422 Plus. These tires use advanced materials and tread patterns to decrease rolling resistance, resulting in better gas mileage. They are ideal for drivers seeking to lower their environmental impact and reduce fuel costs without sacrificing safety.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What are run-flat tires and what are the benefits of them on a car?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Run-flat tires, also known as zero-pressure tires, are reinforced tires that allow you to continue driving for a limited distance after a puncture, typically up to 50 miles at reduced speeds. This feature enhances safety by reducing the risk of being stranded in dangerous areas and eliminating the immediate need to change a tire roadside. Run-flat tires also eliminate the need for a spare tire, freeing up trunk space.</p><p>However, they can be stiffer than regular tires, affecting ride comfort, and are generally more expensive. They're great in a pinch but you probably shouldn't be banking on a run-flat tire to be your do-everything savior if you end up running over a nail — make sure that you're always within range of a reputable tire shop or pick up a spare set of tires from our shop so you're ready for the worst.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can I use all-terrain tires on a passenger car?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>If you define a crossover as a "passenger car," then yes. In general, tires made for SUVs and light trucks will be able to fit on crossover vehicles, though you might have some problems getting them on a sedan because of sizing concerns — especially if your wheel well is a tight squeeze.</p><p>However, they may not provide the best ride comfort, noise levels, or fuel-efficiency on paved roads compared to standard car tires. All-terrain tires are ideal if you frequently drive on unpaved roads or in conditions requiring enhanced traction, but if you can avoid it, we'd recommend going with tires that are specifically rated for your vehicle. Always check the vehicle manufacturer's specifications to ensure compatibility.</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TIRE RATINGS -->
+    <section class="guide-section" id="tire-ratings">
+      <div class="faq-section-label"><img src="assets/icon_faq.svg" alt="" />FAQ</div>
+      <h1 class="section-heading">Tire Ratings</h1>
+      <div class="section-intro">
+        <p>Not all tires are created equal, even those that have the same designation. All tire types are beholden to the different ratings that they bring to the table, and you'll see plenty of combinations of numbers and letters that provide a fairly comprehensive breakdown of how your tire will perform. Here are the most common car tire rating types and how each of them should impact your buying decision.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What Are The Different Kinds Of Car Tire Ratings To Be Aware Of?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>When purchasing car tires, there are several key ratings to be aware of:</p><ul><li><strong>Load Index:</strong> Indicates the maximum weight a tire can support when properly inflated. Higher numbers mean greater load capacity.</li><li><strong>Speed Rating:</strong> Denotes the maximum speed a tire can safely maintain over time. Represented by a letter, with higher letters indicating higher speed capabilities (e.g., "T" for 118 mph, "V" for 149 mph).</li><li><strong>Treadwear Rating:</strong> Part of the Uniform Tire Quality Grading (UTQG) system, it compares a tire's wear rate to a control tire. Higher numbers indicate longer tread life.</li><li><strong>Traction Rating:</strong> Assesses a tire's ability to stop on wet pavement, graded from AA (best) to C.</li><li><strong>Temperature Rating:</strong> Evaluates a tire's resistance to heat, graded from A (best) to C, indicating the tire's ability to dissipate heat and resist temperature-related damage.</li></ul></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What Is Load Index and How Is It Important For Car Tires?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>The load index is a numerical code on a tire's sidewall that indicates the maximum weight a tire can carry when fully inflated. For example, a load index of 91 corresponds to 1,356 pounds per tire. It's crucial because using tires with the correct load index ensures safety, proper handling, and optimal performance, as well as how much payload your vehicle can handle before the tires start to lose pressure just because there's too much stuff in it.</p><p>Overloading tires can lead to excessive wear, increased heat buildup, and potential tire failure. Always choose tires that meet or exceed your vehicle manufacturer's recommended load index for safe and efficient driving.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What Is Speed Rating and What Do I Need?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>The speed rating is a letter on the tire's sidewall that indicates the maximum speed a tire can safely handle over time. It is crucial for safety and performance, ensuring that your tires can handle the speeds at which you drive. Common speed ratings include:</p><ul><li><strong>S:</strong> Up to 112 mph</li><li><strong>T:</strong> Up to 118 mph</li><li><strong>H:</strong> Up to 130 mph</li><li><strong>V:</strong> Up to 149 mph</li><li><strong>Z:</strong> Over 149 mph</li></ul><p>For most passenger cars, an H or V rating is sufficient. However, for high-performance vehicles or spirited driving, a Z-rated tire may be more appropriate. Always match your tire's speed rating with your vehicle's top speed capabilities and your driving habits to ensure safety.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What Is Treadwear Rating And What Does It Measure?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>The treadwear rating is part of the Uniform Tire Quality Grading (UTQG) system and measures the relative wear rate of a tire compared to a reference tire with a rating of 100. A tire with a treadwear rating of 200 would theoretically last twice as long as the reference tire under standardized conditions. Higher treadwear ratings indicate longer-lasting tires, but they can sometimes correlate with harder compounds that may sacrifice some grip. When choosing tires, consider the treadwear rating along with other factors like driving conditions and performance needs.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What Is Traction Rating and Why Is It Important for Car Tires?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>The traction rating measures a tire's ability to stop on wet pavement in a straight line. It is graded from AA (highest) to A, B, and C (lowest). A tire with an AA traction rating will stop in a shorter distance on wet roads compared to a tire with a C rating. This is particularly important for safety in rainy or wet conditions, where good traction can prevent accidents and reduce stopping distances. When choosing tires, especially for areas prone to rain, prioritize higher traction ratings to ensure optimal safety and performance on wet roads.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How Does Temperature Rating Affect Tire Performance?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>The temperature rating evaluates a tire's resistance to heat generation and its ability to dissipate heat effectively. It is graded from A (highest, best heat resistance) to B and C (lower heat resistance). Tires with a higher temperature rating can handle greater heat buildup, which is crucial for high-speed driving or in hot climates. Excessive heat can lead to tire degradation, blowouts, and loss of performance. Choosing tires with an appropriate temperature rating for your driving conditions helps ensure safety and longevity, particularly if you frequently drive at high speeds or in warm environments.</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TIRE SIZE -->
+    <section class="guide-section" id="tire-size">
+      <div class="faq-section-label"><img src="assets/icon_faq.svg" alt="" />FAQ</div>
+      <h1 class="section-heading">Tire Size</h1>
+      <div class="section-intro">
+        <p>Getting the right tire size is critical — it affects everything from how your car handles to how accurate your speedometer reads. Here's what you need to know about tire sizing before you buy.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How to find the correct tire size for my car?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>To find the correct tire size for your car, check the owner's manual or the tire placard located on the driver's side door jamb. This placard shows the recommended tire size, load rating, and inflation pressure. The tire size is typically expressed in a format like "P215/65R15," where "P" indicates the tire type (passenger), "215" represents the tire width in millimeters, "65" is the aspect ratio, "R" denotes radial construction, and "15" is the wheel diameter in inches. You can also check the sidewall of your current tires for this information.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What are the consequences of using the wrong tire size on a car?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Using the wrong tire size can lead to several issues:</p><ul><li>Alter speedometer readings</li><li>Compromised handling</li><li>Increased wear on suspension components</li><li>Oversized tires may rub against the wheel well, leading to damage</li><li>Undersized tires can affect traction and stability</li></ul><p>Always ensure your tire size matches your vehicle's specifications to maintain optimal safety and performance.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How does tire size affect car performance and fuel economy?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Tire size significantly impacts car performance and fuel economy. Larger tires generally improve handling and traction due to a wider contact patch, but they can also increase rolling resistance, which negatively affects fuel economy. Wider tires can improve grip and stability, especially in cornering, but may reduce fuel efficiency. Conversely, narrower tires can improve fuel economy due to reduced rolling resistance. The height of the tire also plays a role; taller tires may offer a smoother ride but can affect speedometer accuracy and fuel consumption. Balancing tire size with your vehicle's specifications ensures optimal performance and efficiency.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can I upsize my car tires without affecting safety?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Yes, you can upsize your car tires, but it's important to do so carefully to maintain safety. When upsizing, you should aim to keep the overall tire diameter as close to the original as possible to preserve speedometer accuracy and handling characteristics. A common approach is to increase the wheel diameter while decreasing the tire's aspect ratio (known as "plus sizing"). This can improve handling and aesthetics while maintaining a similar overall diameter. Always check that the new tires fit within the wheel wells without rubbing and that they meet your vehicle's load and speed rating requirements.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How to read car tire size specifications?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Car tire size specifications are written on the tire's sidewall in a standardized format. For example, "P215/65R15 95H" breaks down as follows:</p><ul><li>"P" indicates the tire type (passenger)</li><li>"215" represents the tire width in millimeters</li><li>"65" is the aspect ratio (the height is 65% of the width)</li><li>"R" denotes radial construction</li><li>"15" is the wheel diameter in inches</li><li>"95H" is the load index (95) and speed rating (H, up to 130 mph)</li></ul></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What tire size is best for sporty driving?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Tires with a lower aspect ratio and a wider tread are ideal for most driving applications, as they offer better grip, handling, and cornering ability. Common sizes include 17-inch or 18-inch tires with a lower profile, such as 225/45R17 or 245/40R18. These sizes enhance performance by providing more road contact and reducing sidewall flex during aggressive maneuvers. However, it's essential to ensure the chosen tire size fits your vehicle's specifications and doesn't compromise safety or ride comfort.</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TIRE WIDTH -->
+    <section class="guide-section" id="tire-width">
+      <div class="faq-section-label"><img src="assets/icon_faq.svg" alt="" />FAQ</div>
+      <h1 class="section-heading">Tire Width</h1>
+      <div class="section-intro">
+        <p>Tire width is one of the most important choices you'll make for your build. Wider tires grip better and look more aggressive — but wider isn't always better for every situation. Here's everything you need to know.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How does tire width impact car handling and stability?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Tire width significantly affects car handling and stability. Wider tires offer a larger contact patch with the road, improving grip and traction, which enhances handling and cornering stability, especially in dry conditions. They provide better lateral stability and can improve braking performance.</p><p>However, that doesn't mean that wide tires should be your go-to option in 100% of circumstances if you just want better handling. Wider tires can also increase rolling resistance, potentially affecting fuel efficiency and ride comfort. Additionally, they may perform less effectively on wet surfaces due to increased hydroplaning risk if not properly designed.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What are the benefits of wider tires for cars?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Wider tires offer several benefits for cars, including improved traction and handling due to a larger contact patch with the road. They enhance cornering stability and provide better braking performance, making them ideal for performance-oriented driving. Wider tires also improve the vehicle's aesthetic appeal, giving it a more aggressive look. However, they can lead to increased rolling resistance, affecting fuel economy and possibly resulting in a firmer ride, so it's essential to weigh these benefits against potential drawbacks.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can I install wider tires on my car without modifications?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>In many cases, you can install slightly wider tires on your car without modifications, as long as they fit within the vehicle's wheel wells and maintain adequate clearance from suspension components — it's never a bad thing to have a little bit of poke from time to time, especially if that's the look that you want your car to have anyway.</p><p>It's important to ensure that the new tire size doesn't interfere with the car's body, causing rubbing during turns, or when the suspension compresses. Consulting with us or using a tire size calculator on our site can help determine the appropriate size increase that your vehicle can accommodate safely.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Are wider tires better for performance driving?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Yes, wider tires are generally better for performance driving. Why?</p><ul><li>They offer a larger contact patch</li><li>Enhance grip and traction</li><li>Better handling and cornering</li><li>Improve braking performance</li></ul><p>However, it's important to ensure that wider tires are compatible with your vehicle's suspension and wheel setup to maintain safety and avoid potential issues like rubbing or increased wear on suspension components.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What is the optimal tire width for compact cars?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>The optimal tire width for compact cars typically ranges between 205mm and 245mm, depending on the specific model and driving needs — that's between 8 and 9.5 inches wide for those of us more comfortable with imperial units.</p><p>Narrower tires, such as 185mm (7.3 inches), are suitable for fuel efficiency and everyday city driving, while wider options, like 245mm (9.5 inches), offer better handling and grip for sportier driving. Always refer to the manufacturer's recommendations and consider your typical driving conditions when selecting tire width to ensure a balance of performance, efficiency, and comfort.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do wider tires affect fuel efficiency in cars?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Yes, wider tires can negatively affect fuel efficiency in cars. They have a larger contact patch with the road, which increases rolling resistance and requires more energy to move the vehicle. This increased rolling resistance can lead to higher fuel consumption. While wider tires offer benefits like improved grip and handling, it's important to consider the trade-off with fuel efficiency, especially if you prioritize fuel economy in your driving experience.</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TIRE HEIGHT / DIAMETER -->
+    <section class="guide-section" id="tire-height">
+      <div class="faq-section-label"><img src="assets/icon_faq.svg" alt="" />FAQ</div>
+      <h1 class="section-heading">Tire Height / Diameter</h1>
+      <div class="section-intro">
+        <p>Tire height — also known as the aspect ratio or overall diameter — plays a huge role in ride comfort, handling precision, and how accurate your speedometer reads. Here's what you need to know before going taller or shorter.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How does tire height affect car performance and ride quality?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Tire height, often referred to as the tire's aspect ratio, impacts car performance and ride quality significantly. Taller tires generally offer a smoother ride because they have more sidewall flex, which helps absorb road imperfections. However, they can reduce handling precision and increase body roll due to the added sidewall flex. Shorter tires improve handling and steering response, as they have less flex and more stability, but they may result in a firmer ride. The right balance depends on the vehicle's purpose and driver preferences.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What are the pros and cons of larger diameter tires for cars?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p><strong>Pros:</strong></p><ul><li><strong>Improved Aesthetics:</strong> Larger diameter tires can give vehicles a more aggressive and sporty appearance</li><li><strong>Better Handling:</strong> They can enhance handling and stability, particularly in dry conditions</li><li><strong>Increased Ground Clearance:</strong> Larger tires can raise the vehicle, improving ground clearance for bad road conditions</li></ul><p><strong>Cons:</strong></p><ul><li><strong>Reduced Ride Comfort:</strong> They often lead to a firmer ride</li><li><strong>Higher Cost:</strong> Larger tires and wheels tend to be more expensive</li><li><strong>Potential Fitment Issues:</strong> They may require vehicle modifications to avoid rubbing and ensure proper clearance</li></ul></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can I use two different tire heights on the same car build?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Using different tire heights on a car is generally not recommended as it can lead to handling issues, uneven wear, and potential damage to the drivetrain, especially in vehicles with all-wheel drive. Different tire heights can affect the overall circumference and rolling diameter, which may impact the speedometer accuracy and vehicle stability. If considering different tire heights for performance purposes, consult with a professional to ensure they are compatible with your car's specifications and maintain overall balance and safety.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What is the impact of tire height on car speedometer accuracy?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Tire height directly affects car speedometer accuracy. Taller tires have a larger circumference, causing the speedometer to under-report your speed because the car travels further with each tire rotation than the speedometer expects. Conversely, shorter tires result in the speedometer over-reporting your speed. Even small differences in tire height can lead to significant discrepancies in speed readings, affecting vehicle performance and legality on the road. Keeping tire sizes within recommended limits is crucial to maintain accurate speedometer readings.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Are taller tires better for smooth rides?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>Yes, taller tires generally provide a smoother ride because they have a higher sidewall, which absorbs more road impacts and vibrations. The increased sidewall height offers more cushioning, making them well-suited for rough or uneven road surfaces. However, the trade-off can be reduced handling precision and increased body roll during sharp turns. Choosing taller tires depends on your priority for comfort over performance. They are ideal for long-distance cruising and everyday driving where comfort is key.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How to choose the best tire height for my car's suspension setup?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 15l6-6 6 6" stroke="#131B25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="faq-a"><p>To choose the best tire height for your car's suspension setup, consider these factors:</p><ul><li><strong>Vehicle Manufacturer Recommendations:</strong> Start with the recommended tire sizes listed in the owner's manual or on the tire placard</li><li><strong>Suspension Type and Setup:</strong> Consider whether your car is running stock suspension, air suspension, coilovers, or any other aftermarket setups, as each may require different tire heights for optimal performance</li><li><strong>Driving Needs:</strong> Decide based on whether you prioritize ride comfort, handling, or highway capability</li><li><strong>Clearance and Fitment:</strong> Ensure the chosen tire height fits without rubbing or requiring significant modifications</li></ul><p>Check out our brand new "Fitment Guides" flow, which will walk you through fitment recommendations for your vehicle, or hit up our sales team to get started on your build!</p></div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- FOOTER                                                       -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <p class="footer-tagline">
+      <strong>BUILD NOW &amp; PAY LATER</strong>
+      &nbsp;WITH 0% APR FINANCING&nbsp;|&nbsp;
+      <span class="stars">★★★★★</span>
+      &nbsp;TRUSTED BY THOUSANDS OF CAR ENTHUSIASTS
+    </p>
+  </div>
+  <div class="footer-cols">
+    <div class="footer-col">
+      <div class="footer-col-title">Need Help?</div>
+      <p>Fitment Industries</p>
+      <div class="contact-block">
+        <span class="ch">Contact Us</span>
+        <a href="tel:9204193274">(920) 419-3274</a>
+        <a href="mailto:alexajsteidl@gmail.com">alexajsteidl@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">OUR WEBSITE</div>
+      <div class="col-link-list">
+        <a href="https://www.fitmentindustries.com/wheels">Shop Wheels</a>
+        <a href="https://www.fitmentindustries.com/tires">Shop Tires</a>
+        <a href="https://www.fitmentindustries.com/suspension">Shop Suspension</a>
+        <a href="https://www.fitmentindustries.com/gallery">Gallery</a>
+        <a href="https://www.fitmentindustries.com/fitment-guides">Fitment Guides</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">RESOURCES</div>
+      <div class="col-link-list">
+        <a href="wheels.html">Wheels Guide</a>
+        <a href="tires.html">Tires Guide</a>
+        <a href="suspension.html">Suspension Guide</a>
+        <a href="https://www.fitmentindustries.com/blog">Blog</a>
+        <a href="https://www.fitmentindustries.com/contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">STAY CONNECTED</div>
+      <div class="social-col">
+        <div class="social-icons-row">
+          <a href="https://www.youtube.com/@FitmentIndustries" target="_blank" class="social-icon-link" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#fff"/></svg></a>
+          <a href="#" class="social-icon-link" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="#fff"/></svg></a>
+          <a href="#" class="social-icon-link" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-icon-link" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.17 8.17 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-terms">
+    <p>
+      <a href="#">Terms of Use</a> |
+      <a href="#">Privacy Policy</a> |
+      © 2025 <a href="https://www.fitmentindustries.com">Fitment Industries</a>
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
+<script src="search-data.js"></script>
+<script src="search.js"></script>
+<script src="wheels.js"></script>
+
+</div><!-- /.page-wrap -->
+</body>
+</html>
